@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Books.API/Books.API.csproj" Id="74bab948-d537-43c3-b5cb-71ae4b1fc92f" />
+  <Project Path="Books.Application/Books.Application.csproj" Id="dad4e02a-7e29-4a97-91d1-59f5f3bd1e02" />
+  <Project Path="Books.Data/Books.Domain.csproj" />
+  <Project Path="Books.Infrastructure/Books.Infrastructure.csproj" />
+</Solution>
